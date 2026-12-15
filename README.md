@@ -19,7 +19,7 @@ A finance management system built with Java.
 
 ## Setup
 
-1. Run the SQL script `finance_manager.sql` in your database.
+1. Run the SQL script `Finance_Pro.sql` in your database.
 2. Open `DBConnection.java` and enter your database password.
 3. Open `ApiClient.java` and enter your API key.
 4. Run `Finance_Management_System.java`.
